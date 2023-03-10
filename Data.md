@@ -14,16 +14,16 @@ Each factor has its own Formula, of which can be used to calculate the _individu
 
 This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
 
-1. **Racecraft** = 100 - ((AFP * 1.8) + (P2C / 10) * 0.2)))
+2. **Racecraft** = 100 - ((AFP * 1.8) + (P2C / 10) * 0.2)))
 
 This calculates 2 weighted factors, Average Finishing Position (AFP) and Points to Champion (P2C).
 
-1. **Awareness** = 100 - ((LC/DED * 0.1))
+3. **Awareness** = 100 - ((LC/DED * 0.1))
 
 This calculates 2 weighted factors, Driver Errors resulting in DNFs (DED) and Laps Completed (LC).
 
-1. Experience
+4. Experience
 
-1. Reliability
+5. Reliability
 
-1. Strategy
+6. Strategy
