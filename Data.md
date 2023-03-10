@@ -4,17 +4,19 @@ The _"Driver"_ dictionary, found near the top of the script, is used to quantify
 
 It is also important to note that the Rating Number itself is arbitrary, whether it's 83 or 0.83 - the only thing with real meaning is the gap between each individual driver. As long as the gap stays the same percentage, that's all that matters. The Rating Number (50-100) is just an easier way for us humans to quantify the driver itself.
 
-Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below, along with the Formula and examples of them in use:
+Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below:
 
 
 
 ***
 
-1. **Qualifying** - (100 - (AQP * 1.8) + ((10 - H2H) * 0.2)))
+1. **Qualifying** = 100 - ((AQP * 1.8) + ((10 / H2H) * 0.2))
 
-This takes calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H) - the formula is complicated but it provides an accurate picture into their average qualifying performance. For example, when you substitute their AQP and H2H into the formula. Max Verstappen (the best Qualifier on the grid, given this formula) is given a score of 97, and Nicholas Latifi (the worst Qualifier on the grid, given this formula) is given a score of 65.
+This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
 
-1. Racecraft
+1. **Racecraft** = 100 - ((AFP * 1) + (P2C / 10) * 0.2)))
+
+This calculates 2 weighted factors, Average Finishing Position (AFP) and Points to Champion (P2C).
 
 1. Awareness
 
