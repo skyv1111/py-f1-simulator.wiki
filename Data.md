@@ -11,6 +11,7 @@ Each factor has its own Formula, of which can be used to calculate the _individu
 ***
 
 1. **Qualifying** - (100 - (AQP * 1.8) + ((10 - H2H) * 0.2)))
+
 This takes calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H) - the formula is complicated but it provides an accurate picture into their average qualifying performance. For example, when you substitute their AQP and H2H into the formula. Max Verstappen (the best Qualifier on the grid, given this formula) is given a score of 97, and Nicholas Latifi (the worst Qualifier on the grid, given this formula) is given a score of 65.
 
 1. Racecraft
