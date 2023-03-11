@@ -6,7 +6,7 @@ It is also important to note that the Rating Number itself is arbitrary, whether
 
 Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below:
 
-### Driver factors
+> ### Driver factors
 
 1. **Qualifying**: _100 - ((AQP * 1.8) + ((H2H / 10) * 0.2))_
 
@@ -20,9 +20,9 @@ This calculates 2 weighted factors, Average Finishing Position (AFP) and Points 
 
 This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DED)
 
-4.` Experience`
+4. Experience
 
-### Team factors
+> ### Team factors
 
 5. Reliability
 
