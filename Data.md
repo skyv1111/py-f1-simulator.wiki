@@ -15,17 +15,17 @@ Each factor has its own Formula, of which can be used to calculate the _individu
 ## Driver factors
 
 ### **Qualifying**
-_95 - (AQP * 1.8) + ((H2H / 10) * 0.2))_
+_95 - (AQP * 5) + ((H2H * 0.5))_
 
 This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
 
 ### **Racecraft**
-_95 - (AFP * 1.8) + ((P2C / 10) * 0.2))_
+_95 - (AFP * 5) + ((P2C * 0.05))_
 
 This calculates 2 weighted factors, Average Finishing Position (AFP) and Points to Champion (P2C).
 
 ### **Awareness**
-_(95 - (PP * 2.8) + (DED / 10) * 2))_
+_95 - (PP * 5) + (DED * 2))_
 
 This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DED).
 
