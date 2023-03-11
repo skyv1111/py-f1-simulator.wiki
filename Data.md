@@ -8,7 +8,7 @@ Each factor has its own Formula, of which can be used to calculate the _individu
 
 > ### Driver factors
 
-1. **Qualifying**: _100 - ((AQP * 1.8) + ((H2H / 10) * 0.2))_
+##  **Qualifying**: _100 - ((AQP * 1.8) + ((H2H / 10) * 0.2))_
 
 This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
 
