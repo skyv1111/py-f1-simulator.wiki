@@ -4,6 +4,10 @@ The _"Driver"_ dictionary, found near the top of the script, is used to quantify
 
 It is also important to note that the Rating Number itself is arbitrary, whether it's 83 or 0.83 - the only thing with real meaning is the gap between each individual driver. As long as the gap stays the same percentage, that's all that matters. The Rating Scale (95 - 65) is just an easier way for us humans to quantify the driver itself.
 
+It should also be noted that each rating is scaled after the Formula is applied to ensure that the scale of the numbers is always (95 - 65). This formula takes the original ratings, converts them into a decimal and scales them up accordingly to fit the (95 - 65) scale.
+
+_scaled_rating = 65 + ((rating - min_scale) / (max_scale - min_scale)) * 30_
+
 Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below:
 
 ***
@@ -11,17 +15,17 @@ Each factor has its own Formula, of which can be used to calculate the _individu
 ## Driver factors
 
 ### **Qualifying**
-_100 - ((AQP * 1.8) + ((H2H / 10) * 0.2))_
+_95 - (AQP * 1.8) + ((H2H / 10) * 0.2))_
 
 This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
 
 ### **Racecraft**
-_100 - ((AFP * 1.8) + (P2C / 10) * 0.2)))_
+_95 - (AFP * 1.8) + ((P2C / 10) * 0.2))_
 
 This calculates 2 weighted factors, Average Finishing Position (AFP) and Points to Champion (P2C).
 
 ### **Awareness**
-_100 - ((PP * 2.2) + (DED * 2)))_
+_(95 - (PP * 2.8) + (DED / 10) * 2))_
 
 This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DED).
 
@@ -34,15 +38,3 @@ This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Dri
 ### Reliability
 
 ### Strategy
-
-
-***
-
-## Scaling
-
-It should also be noted that each rating is scaled after the Formula is applied to ensure that the scale of the numbers is always (95 - 65).
-
-### Formula
-_scaled_rating = 65 + ((rating - min_scale) / (max_scale - min_scale)) * 30_
-
-This formula takes the original ratings, converts them into a decimal and scales them up accordingly to fit the (95 - 65) scale 
