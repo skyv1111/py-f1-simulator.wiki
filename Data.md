@@ -15,19 +15,19 @@ Each factor has its own Formula, of which can be used to calculate the _individu
 ## Driver factors
 
 ### **Qualifying**
-_(AQP * 5) + ((H2H * 0.5))_
+_(AQP * 5) + (H2H * 0.5)_
 
 This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
 
 ### **Racecraft**
-_(AFP * 5) + ((P2C * 0.05))_
+_(AFP * 5) + ((P2C * 0.05)_
 
 This calculates 2 weighted factors, Average Finishing Position (AFP) and Points to Champion (P2C).
 
 ### **Awareness**
-_(PP * 5) + (DED * 2))_
+_(PP * 3) + (DD * 2)_
 
-This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DED).
+This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DD).
 
 ### Experience
 _(RS)_
@@ -39,5 +39,10 @@ This calculates 1 unweighted factor, Career Race Starts to Leader (RS).
 ## Team factors
 
 ### Reliability
+_((TD * 2) / (LC * 0.00001))_
+
+This calculates 2 weighted factors, Technical Errors resulting in DNFs (DED) and Total Laps Completed (LC).
 
 ### Strategy
+
+![image](https://user-images.githubusercontent.com/91033422/224513665-992d04d7-59cb-48d2-84f2-41ad4045a431.png)
