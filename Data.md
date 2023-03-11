@@ -1,4 +1,11 @@
-> ## Driver Dictionary
+‎ 
+![image](https://user-images.githubusercontent.com/91033422/224514296-6c8c1fc3-458b-47e3-8c6f-6cb9655977f6.png)
+
+
+***
+
+
+## Driver Dictionary
 
 The _"Driver"_ dictionary, found near the top of the script, is used to quantify each F1 2022 Driver's skill level into 6 main factors, of which there are 4 _driver_ factors and 2 _team_ factors. Each factor contributes differently to _different stages_ of the weekend. For example, simulated Qualifying Sessions will use the averages of Qualifying data taken over the entire year, while Simulated DNFs will use a mix of the _Reliability_ and _Awareness_ factors to determine if a DNF is caused through driver error or technical issues.
 
@@ -10,9 +17,7 @@ _scaled_rating = 65 + ((rating - min_scale) / (max_scale - min_scale)) * 30_
 
 Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below:
 
-***
-
-## Driver factors
+## Driver Factors
 
 ### **Qualifying**
 _(AQP * 5) + (H2H * 0.5)_
@@ -36,7 +41,7 @@ This calculates 1 unweighted factor, Career Race Starts to Leader (RS).
 
 ***
 
-## Team factors
+## Team Factors
 
 ### Reliability
 _((TD * 2) / (LC * 0.00001))_
@@ -45,4 +50,4 @@ This calculates 2 weighted factors, Technical Errors resulting in DNFs (DED) and
 
 ### Strategy
 
-![image](https://user-images.githubusercontent.com/91033422/224513665-992d04d7-59cb-48d2-84f2-41ad4045a431.png)
+
