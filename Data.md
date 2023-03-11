@@ -30,6 +30,9 @@ _95 - (PP * 5) + (DED * 2))_
 This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DED).
 
 ### Experience
+_95 - (RS)_
+
+This calculates 1 unweighted factor, Career Race Starts to Leader (RS).
 
 ***
 
