@@ -20,9 +20,9 @@ This calculates 2 weighted factors, Average Finishing Position (AFP) and Points 
 
 This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DED)
 
-4. Experience
+4.` Experience`
 
-### Driver factors
+### Team factors
 
 5. Reliability
 
