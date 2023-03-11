@@ -2,7 +2,7 @@
 
 The _"Driver"_ dictionary, found near the top of the script, is used to quantify each F1 2022 Driver's skill level into 6 main factors, of which there are 4 _driver_ factors and 2 _team_ factors. Each factor contributes differently to _different stages_ of the weekend. For example, simulated Qualifying Sessions will use the averages of Qualifying data taken over the entire year, while Simulated DNFs will use a mix of the _Reliability_ and _Awareness_ factors to determine if a DNF is caused through driver error or technical issues.
 
-It is also important to note that the Rating Number itself is arbitrary, whether it's 83 or 0.83 - the only thing with real meaning is the gap between each individual driver. As long as the gap stays the same percentage, that's all that matters. The Rating Number (50-100) is just an easier way for us humans to quantify the driver itself. In addition, if a value like Driver Errors resulting in DNFs (DED) equals 0, that part of the formula is disregarded.
+It is also important to note that the Rating Number itself is arbitrary, whether it's 83 or 0.83 - the only thing with real meaning is the gap between each individual driver. As long as the gap stays the same percentage, that's all that matters. The Rating Number (75-95) is just an easier way for us humans to quantify the driver itself. In addition, if a value like Driver Errors resulting in DNFs (DED) equals 0, that part of the formula is disregarded.
 
 Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below:
 
@@ -18,9 +18,9 @@ This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number
 
 This calculates 2 weighted factors, Average Finishing Position (AFP) and Points to Champion (P2C).
 
-3. **Awareness** = 100 - ((LC/DED * 0.1))
+3. **Awareness** = 100 - ((PP * 2.2) + (DED * 2)))
 
-This calculates 2 weighted factors, Driver Errors resulting in DNFs (DED) and Laps Completed (LC).
+This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DED)
 
 4. Experience
 
