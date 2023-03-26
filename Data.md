@@ -47,5 +47,8 @@ _((TD * 2) / (LC * 0.00001))_
 This calculates 2 weighted factors, Technical Errors resulting in DNFs (DED) and Total Laps Completed (LC).
 
 ### Strategy
+_((DPR * 2) + TFP)_
+
+This calculates 2 weighted factors, DHL Pitstop Ranking Points to Leader (DPR) and Fastest Pitstops to Leader (TFP).
 
 
