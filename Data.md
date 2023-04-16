@@ -12,12 +12,12 @@ It should also be noted that each rating is scaled after the Formula is applied 
 
 _scaled_rating = 65 + ((rating - min_scale) / (max_scale - min_scale)) * 30_
 
-Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below:
+Each factor has its own Formula, of which can be used to calculate the _individual_ driver scores, of which are typically rated on other internal factors. These factors are listed below, with the number in the brackets signifying the factor at which the data is multiplied by:
 
 ## Driver Factors
 
 ### **Qualifying**
-_(Average Qualifying Position * 5) + (Number of times Outqualified by Teammate * 0.5)_
+_Average Qualifying Position (5) + Number of times Outqualified by Teammate (0.5)_
 
 This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
 
