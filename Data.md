@@ -17,37 +17,23 @@ Each factor has its own Formula, of which can be used to calculate the _individu
 ## Driver Factors
 
 ### **Qualifying**
-_Average Qualifying Position (5) + Number of times Outqualified by Teammate (0.5)_
-
-This calculates 2 weighted factors, Average Qualifying Position (AQP) and Number of times Outqualified by Teammate (H2H).
+_Average Qualifying Position (1) + Number of times Outqualified by Teammate (0.1)_
 
 ### **Racecraft**
-_(AFP * 5) + ((P2C * 0.05)_
-
-This calculates 2 weighted factors, Average Finishing Position (AFP) and Points to Champion (P2C).
+_Average Finishing Position (1) + Points to Champion (0.01)_
 
 ### **Awareness**
-_(PP * 3) + (DD * 2)_
-
-This calculates 2 weighted factors, Penalty Points at end of Season (PP) and Driver Errors resulting in DNFs (DD).
+_Penalty Points at end of Season (1.5) + Driver Errors resulting in a DNF (1)_
 
 ### Experience
-_(RS)_
-
-This calculates 1 unweighted factor, Career Race Starts to Leader (RS).
-
-***
+_Career Race Starts to Leader (1)_
 
 ## Team Factors
 
 ### Reliability
-_((TD * 2) / (LC * 0.00001))_
-
-This calculates 2 weighted factors, Technical Errors resulting in DNFs (DED) and Total Laps Completed (LC).
+_Technical Errors resulting in a DNF (1) / Total Laps Completed (0.00005)_
 
 ### Strategy
-_((DPR * 2) + TFP)_
-
-This calculates 2 weighted factors, DHL Pitstop Ranking Points to Leader (DPR) and Fastest Pitstops to Leader (TFP).
+_DHL Pitstop Ranking Points to Leader (2) + Fastest Pitstops to Leader (1)_
 
 
